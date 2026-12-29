@@ -1,0 +1,6 @@
+2026-12-09 20:52:02 - root - DEBUG - Adding 10+15 = 25
+2026-12-09 20:52:02 - root - DEBUG - subtracting 15-10 = 5
+2026-12-09 20:53:22 - root - DEBUG - Adding 10+15 = 25
+2026-12-09 20:53:22 - root - DEBUG - subtracting 15-10 = 5
+2026-12-09 20:53:22 - root - DEBUG - Multiply 10*15 = 150
+2026-12-09 20:53:22 - root - DEBUG - Division 20/10 = 2.0

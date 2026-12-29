@@ -1,0 +1,9 @@
+Here is some ready-to-copy sample text across multiple lines:
+
+Line 1: Quick morning note before the meeting starts.
+
+Line 2: Check the layout on both desktop and mobile screens.
+
+Line 3: Make sure line breaks stay intact when pasted.
+
+Line 4: Update the draft once feedback comes in.
